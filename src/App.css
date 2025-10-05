@@ -1,38 +1,244 @@
 .App {
   text-align: center;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+main{
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  width: 98%;
+  height: 51vh;
+  justify-content: space-evenly;
+  align-items: center;
+  background: url("https://influtics.temptics.com/assets/img/banner-2-bg.jpg");
+  /* background: url("https://housing.com/news/wp-content/uploads/2022/11/wooden-wall-designs-3.jpg") ; */
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+.writings{
+  display: flex;
+  flex-direction: column;
+  /* width: 56vw; */
+  padding: 4px 12px;
+  margin: 4px 13px;
+}
+
+.button-arrange{
+  display: flex;
+  flex-wrap: wrap;
+  padding:  4px 11px;
+  justify-content: space-evenly;
+}
+
+.button-arrange > button{
+  color: azure;
+  /* background: linear-gradient(to right,#ff5a1d, #c50773); */
+  cursor: pointer;
+  transition-duration: 0.5s;
+  transition-delay: 0.9s;
+  
+}
+
+header {
+  background-color: #e1e5e2c9;
+  height: 18vh;
+  width: 97%;
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: row;
+  align-items: center;
+  /* justify-content: center; */
+  justify-content: space-around;
+  /* font-size: calc(10px + 2vmin); */
+  font-size: 18px;
+  color: rgb(174, 117, 117);
+  position: fixed;
+  padding: 3px 5px;
+  margin: 2px 8px;
+}
+.nav-links{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-links > li{
+  list-style: none;
+  padding: 4px 9px;
+
+  &:hover{
+    color: blueviolet;
   }
 }
 
+#Sign-in-button{
+  background-color: rgb(240, 196, 139);
+  border: 1px solid gainsboro;
+  cursor: pointer;
+  transition: 0.6s;
+  /* margin-right: 5px; */
+  &:hover{
+    background-color: cornflowerblue;
+  }
+}
+
+section{
+  width: 200px;
+  height: 110px;
+  border: 1px solid rgb(249, 247, 247);
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: 10px;
+  background-color: rgb(248, 242, 246);
+  box-shadow: 0 0 27px rgb(252, 181, 181);
+}
+
+#fb-icon{
+  margin: 2px 6px;
+  font-size: 27px;
+}
+h4, p{
+  margin: 3px;
+}
+#social-button{
+  padding: 3px 4px;
+  margin: 5px 18px;
+  border: none;
+  background-color: coral;
+}
+#list-of-social{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+/* <i class="fa-brands fa-square-instagram"></i> */
+
+#front-icon{
+  background-color: rgb(250, 177, 225);
+  height: 40px;
+  width: 40px;
+  color: rgb(255, 0, 0);
+  font-size: 21px;
+  border-radius: 50%;
+  padding: 6px;
+  &:hover{
+    background-color: red;
+    color: white;
+  }
+}
+
+#back-icon{
+  background-color: rgb(250, 177, 225);
+  height: 40px;
+  width: 40px;
+  color: rgb(255, 0, 0);
+  font-size: 21px;
+  border-radius: 50%;
+  padding: 6px;
+  &:hover{
+    background-color: red;
+    color: white;
+  }
+}
+
+.fwd-bkwd-icon{
+  display: flex;
+  justify-content: space-evenly;
+}
+
+#newslett{
+   background-color: rgb(250, 250, 16);
+  height: 50px;
+  width: 85px;
+  color: blue;
+  font-size: 18px;
+  padding: 3px 5px;
+  &:hover{
+    background-color: rgb(16,250, 250);
+    color: rgb(237, 39, 4);
+  } 
+}
+
+footer{
+  background-color: darkslategray;
+  padding: 4px 12px;
+  color: aliceblue;
+}
+
+.email-contain{
+  background-color: rgb(255, 140, 0);
+}
+
+.centralized-ones{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.detailed-navigoated{
+  background-color: rgb(250, 215, 220);
+  height: 75vh;
+  width: 83vw;
+  border-radius: 10px;
+}
+
+.the-headlines{
+    display: flex;
+    flex-wrap: wrap;
+  justify-content: space-between;
+  width: 99vw;
+}
+
+h5{
+  margin: 10px;
+}
+
+/* .picture-forms{
+
+} */
+
+
+article{
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+}
+
+.footer-links{
+  color: whitesmoke;
+  &:hover{
+    color: rgb(235, 20, 63);
+  }
+}
+
+@media (max-width: 550px) {
+  
 .App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+  background-color: #c3f7d5c9;
+  min-height: 22vh;
+  width: 95%;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  /* justify-content: center; */
+  justify-content: space-around;
+  /* font-size: calc(10px + 2vmin); */
+  font-size: 18px;
+  color: rgb(253, 150, 150);
+  position: fixed;
+  padding: 3px 5px;
+  margin: 2px 8px;
+}
+footer{
+  background-color: darkslategray;
+  padding: 4px 12px;
+  color: aliceblue;
+  display: flex;
+  flex-direction: column;
 }
 
-.App-link {
-  color: #61dafb;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+#new-section-blScreen{
+  box-shadow: none;
 }
